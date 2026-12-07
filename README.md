@@ -92,8 +92,8 @@ figures/                   README figures
 
 ## Team
 
-- **Anna Firica:** most of the code
-- **Ren Szabo:** part of the code
+- **Anna Firica:**
+- **Ren Szabo:**
 
 ## References
 
