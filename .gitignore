@@ -1,0 +1,7 @@
+# raw EEG arrays (course copy of THINGS-EEG2), not redistributed
+data/sub-*.npy
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
